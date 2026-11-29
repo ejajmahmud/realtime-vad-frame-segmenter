@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "realtime-vad-frame-segmenter"
+version = "0.1.0"
+description = "Pure-Python PCM16 audio RMS energy and zero-crossing-rate Voice Activity Detection (VAD) segmenter with hangover smoothing, min-speech filtering, and pre-roll ring buffering"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+realtime-vad-frame-segmenter = "realtime_vad_frame_segmenter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["realtime_vad_frame_segmenter*"]
